@@ -38,6 +38,6 @@ You don't need to be technical. If you can read 2 numbers off a screen, you can 
 ## Next
 
 - More free training: https://ekaistone.com/training
-- Broken, and you can't fix it yourself? Strategy Call + Action Plan, $2,500: https://ekaistone.com/strategy-session/playbook
+- Broken, and you can't fix it yourself? Strategy Session + Playbook, $2,500: https://ekaistone.com/strategy-session/playbook
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.
